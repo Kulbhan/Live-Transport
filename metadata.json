@@ -1,0 +1,6 @@
+{
+  "name": "Live Transport",
+  "description": "Real-time public transit tracking, schedules, E-Bus fleet oversight, driver location sharing with punctuality tips, and live service alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
